@@ -1,0 +1,13 @@
+{
+  "indexes": [
+    {
+      "collectionGroup": "SANPHAM",
+      "queryScope": "COLLECTION",
+      "fields": [
+        {"fieldPath": "MaDanhMuc", "order": "ASCENDING"},
+        {"fieldPath": "TrangThai", "order": "ASCENDING"}
+      ]
+    }
+  ],
+  "fieldOverrides": []
+}

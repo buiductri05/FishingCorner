@@ -1,0 +1,12 @@
+.venv/
+.tools/
+staticfiles/
+__pycache__/
+*.py[cod]
+.env
+.firebase/
+*-debug.log
+firebase-export*/
+*-firebase-adminsdk-*.json
+serviceAccountKey.json
+FishingCorner-source.zip
